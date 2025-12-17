@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>BZM App</title>
+<link rel="stylesheet" href="styles.css">
+<script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-database-compat.js"></script>
+</head>
+<body>
+
+<h1 id="app-title">BZM</h1>
+
+<section id="auth-screen">
+  <h2>Login</h2>
+  <input id="login-email" placeholder="Email">
+  <input id="login-pass" type="password" placeholder="Password">
+  <button id="login-btn">Login</button>
+</section>
+
+<section id="admin-screen" class="hidden">
+  <h2>Admin Panel</h2>
+
+  <h3>Search User</h3>
+  <input id="admin-search-email" placeholder="User email">
+  <button id="admin-search-btn">Search</button>
+  <div id="admin-search-result"></div>
+
+  <button id="admin-logout">Close Admin</button>
+</section>
+
+<script src="app.js"></script>
+</body>
+</html>
